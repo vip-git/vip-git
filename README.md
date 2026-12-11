@@ -1,7 +1,7 @@
 ## Hey there 👋
-Have an amazing `Thursday` ⚡⚡⚡
+Have an amazing `Friday` ⚡⚡⚡
 
-Did you know Today on `10th of December`
+Did you know Today on `11th of December`
  
  [<img src="" width="300" />]() 
  ```
